@@ -1,0 +1,50 @@
+Circuit: * C:\users\guy\My Documents\Daylight\Daylight_Hardware_V2\Boost_30V.asc
+
+Direct Newton iteration failed to find .op point.  (Use ".option noopiter" to skip.)
+Starting Gmin stepping
+Gmin = 10
+Gmin = 1.07374
+Gmin = 0.115292
+Gmin = 0.0123794
+Gmin = 0.00132923
+Gmin = 0.000142725
+Gmin = 1.5325e-05
+Gmin = 1.6455e-06
+Gmin = 1.76685e-07
+Gmin = 1.89714e-08
+Gmin = 2.03704e-09
+Gmin = 2.18725e-10
+Gmin = 2.34854e-11
+Gmin = 2.52173e-12
+Gmin = 2.70769e-13
+Gmin = 0
+Gmin stepping succeeded in finding the operating point.
+
+Ignoring empty pin current: Ix(u2:11)
+Ignoring empty pin current: Ix(u2:12)
+Ignoring empty pin current: Ix(u2:13)
+Ignoring empty pin current: Ix(u2:14)
+Ignoring empty pin current: Ix(u2:11)
+Ignoring empty pin current: Ix(u2:12)
+Ignoring empty pin current: Ix(u2:13)
+Ignoring empty pin current: Ix(u2:14)
+Heightened Def Con from 4.37679e-05 to 4.37679e-05
+
+Date: Fri Nov 10 12:36:58 2023
+Total elapsed time: 1006.542 seconds.
+
+tnom = 27
+temp = 27
+method = modified trap
+totiter = 44118320
+traniter = 44117807
+tranpoints = 14831019
+accept = 10833062
+rejected = 3997958
+matrix size = 134
+fillins = 62
+solver = Normal
+Avg thread counts: 1.0/1.0/1.0/1.0
+Matrix Compiler1: 8.41 KB object code size  1.9/1.7/[0.7]
+Matrix Compiler2: 9.56 KB object code size  1.2/1.8/[1.0]
+
