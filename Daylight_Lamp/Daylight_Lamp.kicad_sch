@@ -840,6 +840,129 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:Battery_Cell"
 			(pin_numbers
 				(hide yes)
@@ -898,6 +1021,39 @@
 				)
 			)
 			(property "Description" "Single-cell battery"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Device" "V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Type" "DC"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=+ 2=-"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2416,6 +2572,105 @@
 								(size 1.27 1.27)
 							)
 						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole without connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
 					)
 				)
 			)
@@ -4593,7 +4848,7 @@
 		(uuid "6220287c-def7-4920-ac68-06391b6a108d")
 	)
 	(junction
-		(at 132.08 177.8)
+		(at 124.46 177.8)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0edb1934-65a0-4e83-9f25-b04b3b0ec6f9")
@@ -4659,6 +4914,12 @@
 		(uuid "4c8cb90f-6403-49ff-ad8f-74bcdb14ac09")
 	)
 	(junction
+		(at 142.24 179.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4f3ea937-e2c7-4fdb-9737-9c0da27e1dd0")
+	)
+	(junction
 		(at 186.69 52.07)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4675,6 +4936,24 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "526ed797-ad05-4c8c-93c2-7bf799a99fe6")
+	)
+	(junction
+		(at 252.73 27.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "564c782a-5c9e-4ec8-8258-2a1ebc7e60d0")
+	)
+	(junction
+		(at 243.84 27.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5664e9e1-3ad4-4a8a-a02a-3fd6ec887bbe")
+	)
+	(junction
+		(at 30.48 153.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "59e0a288-9df1-4528-8eb2-48163669814c")
 	)
 	(junction
 		(at 186.69 63.5)
@@ -4707,6 +4986,18 @@
 		(uuid "65d9dcf4-06bd-46dd-bb2d-4cf75ecba2e5")
 	)
 	(junction
+		(at 194.31 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "672a105a-a8bd-483a-8754-cbfa64eab207")
+	)
+	(junction
+		(at 203.2 87.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6b81bcdc-873a-4243-a294-c03c3f01f02c")
+	)
+	(junction
 		(at 127 177.8)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4737,7 +5028,7 @@
 		(uuid "8d52c53c-b22d-41bf-86c8-50e124375103")
 	)
 	(junction
-		(at 207.01 36.83)
+		(at 207.01 41.91)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "94fdad5b-bf30-4f76-82e1-028735a125b4")
@@ -4759,6 +5050,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a6972813-ecee-49ae-8d08-70eb89a28d34")
+	)
+	(junction
+		(at 261.62 27.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a96b685c-ff53-494d-a8b5-89dd7b4ddca4")
+	)
+	(junction
+		(at 27.94 156.21)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "aa1eba88-afcc-4546-b128-3eccfa1d94b5")
 	)
 	(junction
 		(at 52.07 142.24)
@@ -4888,13 +5191,13 @@
 	)
 	(wire
 		(pts
-			(xy 229.87 77.47) (xy 240.03 77.47)
+			(xy 219.71 110.49) (xy 219.71 111.76)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "005eb05d-fbf8-4ab2-a8ae-e174df9d03ae")
+		(uuid "00bc1d03-1a6e-4dc0-8f83-d4e1842ec595")
 	)
 	(wire
 		(pts
@@ -4955,6 +5258,16 @@
 			(type default)
 		)
 		(uuid "065d3d30-d635-4b22-8648-aa6107936d3e")
+	)
+	(wire
+		(pts
+			(xy 17.78 151.13) (xy 17.78 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "075045af-f21a-4ebb-a910-f0341de0ff01")
 	)
 	(wire
 		(pts
@@ -5048,6 +5361,16 @@
 	)
 	(wire
 		(pts
+			(xy 252.73 26.67) (xy 252.73 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1237a6be-8e96-432e-9ea1-42419b43168d")
+	)
+	(wire
+		(pts
 			(xy 166.37 146.05) (xy 166.37 149.86)
 		)
 		(stroke
@@ -5085,6 +5408,16 @@
 			(type default)
 		)
 		(uuid "14269c4e-80b3-401b-a444-422d93d17c3b")
+	)
+	(wire
+		(pts
+			(xy 194.31 99.06) (xy 240.03 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15460184-ab86-4999-8477-7f91d6f5c8cf")
 	)
 	(wire
 		(pts
@@ -5168,6 +5501,16 @@
 	)
 	(wire
 		(pts
+			(xy 149.86 177.8) (xy 149.86 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b233a7a-c924-4f3e-ac46-bb7d07d09af4")
+	)
+	(wire
+		(pts
 			(xy 208.28 39.37) (xy 208.28 34.29)
 		)
 		(stroke
@@ -5195,16 +5538,6 @@
 			(type default)
 		)
 		(uuid "1ecbd886-2f74-4c54-b257-fbf5346bdb5f")
-	)
-	(wire
-		(pts
-			(xy 48.26 153.67) (xy 30.48 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1f746c92-9728-403b-b553-9efdef3090b2")
 	)
 	(wire
 		(pts
@@ -5268,6 +5601,16 @@
 	)
 	(wire
 		(pts
+			(xy 142.24 179.07) (xy 142.24 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "281a05ad-0056-45b2-88e6-9c49316ae533")
+	)
+	(wire
+		(pts
 			(xy 142.24 175.26) (xy 142.24 177.8)
 		)
 		(stroke
@@ -5298,7 +5641,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 177.8) (xy 127 177.8)
+			(xy 119.38 177.8) (xy 142.24 177.8)
 		)
 		(stroke
 			(width 0)
@@ -5368,7 +5711,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 142.24) (xy 20.32 142.24)
+			(xy 33.02 142.24) (xy 16.51 142.24)
 		)
 		(stroke
 			(width 0)
@@ -5405,6 +5748,26 @@
 			(type default)
 		)
 		(uuid "3d9c1f4d-2197-44ec-8554-567fbd1799e9")
+	)
+	(wire
+		(pts
+			(xy 149.86 179.07) (xy 142.24 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ddca7e1-0b93-42af-9644-e3a26020b801")
+	)
+	(wire
+		(pts
+			(xy 243.84 26.67) (xy 243.84 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e2c33fd-b54c-47a9-922d-ee4f43d638a0")
 	)
 	(wire
 		(pts
@@ -5518,7 +5881,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 129.54) (xy 67.31 133.35)
+			(xy 64.77 127) (xy 64.77 133.35)
 		)
 		(stroke
 			(width 0)
@@ -5528,13 +5891,33 @@
 	)
 	(wire
 		(pts
-			(xy 20.32 142.24) (xy 20.32 140.97)
+			(xy 16.51 142.24) (xy 16.51 139.7)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "457b8115-c4e5-4530-b06f-e3424d9034b4")
+	)
+	(wire
+		(pts
+			(xy 219.71 76.2) (xy 219.71 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c3c44b6-352d-487c-a0a7-0e2d007e7820")
+	)
+	(wire
+		(pts
+			(xy 219.71 111.76) (xy 240.03 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d2a94fc-3e31-4d10-a4d1-309ae1314057")
 	)
 	(wire
 		(pts
@@ -5558,7 +5941,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 99.06) (xy 240.03 99.06)
+			(xy 125.73 99.06) (xy 194.31 99.06)
 		)
 		(stroke
 			(width 0)
@@ -5698,7 +6081,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 87.63) (xy 214.63 87.63)
+			(xy 113.03 87.63) (xy 203.2 87.63)
 		)
 		(stroke
 			(width 0)
@@ -5788,16 +6171,6 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 177.8) (xy 132.08 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6670cfe1-dbce-4bc3-9066-0abb765f2076")
-	)
-	(wire
-		(pts
 			(xy 180.34 143.51) (xy 184.15 143.51)
 		)
 		(stroke
@@ -5865,6 +6238,16 @@
 			(type default)
 		)
 		(uuid "6f92bbf5-6ac8-430b-8d50-718e69f8b8a3")
+	)
+	(wire
+		(pts
+			(xy 219.71 77.47) (xy 240.03 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72f7c255-906f-44c0-8780-0181f5e492c7")
 	)
 	(wire
 		(pts
@@ -5958,6 +6341,16 @@
 	)
 	(wire
 		(pts
+			(xy 17.78 153.67) (xy 30.48 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c72eda2-47c8-476d-8443-64c6c66c027f")
+	)
+	(wire
+		(pts
 			(xy 139.7 17.78) (xy 186.69 17.78)
 		)
 		(stroke
@@ -5965,6 +6358,16 @@
 			(type default)
 		)
 		(uuid "7e944e24-688d-4dc5-8ac7-8d34d0ad03f6")
+	)
+	(wire
+		(pts
+			(xy 194.31 97.79) (xy 194.31 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f34fcd7-a215-4301-8218-d5dcc61d65a8")
 	)
 	(wire
 		(pts
@@ -6028,6 +6431,16 @@
 	)
 	(wire
 		(pts
+			(xy 270.51 26.67) (xy 270.51 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "852ce77f-5dd1-4778-8e01-03f0d1ed463c")
+	)
+	(wire
+		(pts
 			(xy 46.99 172.72) (xy 60.96 172.72)
 		)
 		(stroke
@@ -6035,6 +6448,16 @@
 			(type default)
 		)
 		(uuid "85c9f1ff-ab7c-409c-8d0b-bd6c91e1994b")
+	)
+	(wire
+		(pts
+			(xy 270.51 27.94) (xy 261.62 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "871d4137-2288-4833-bbfb-ae1e9059e42a")
 	)
 	(wire
 		(pts
@@ -6088,6 +6511,16 @@
 	)
 	(wire
 		(pts
+			(xy 30.48 153.67) (xy 48.26 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a5d2aad-af42-4430-b399-7c5c7ae5b6fd")
+	)
+	(wire
+		(pts
 			(xy 118.11 177.8) (xy 119.38 177.8)
 		)
 		(stroke
@@ -6095,6 +6528,16 @@
 			(type default)
 		)
 		(uuid "8a80e096-6413-4360-9ab2-946b83d949c2")
+	)
+	(wire
+		(pts
+			(xy 261.62 26.67) (xy 261.62 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b1e2195-788e-4319-a31f-e363ebb929db")
 	)
 	(wire
 		(pts
@@ -6128,7 +6571,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 133.35) (xy 71.12 133.35)
+			(xy 64.77 133.35) (xy 71.12 133.35)
 		)
 		(stroke
 			(width 0)
@@ -6198,7 +6641,7 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 36.83) (xy 207.01 36.83)
+			(xy 204.47 41.91) (xy 207.01 41.91)
 		)
 		(stroke
 			(width 0)
@@ -6225,6 +6668,16 @@
 			(type default)
 		)
 		(uuid "96329078-51aa-4345-86c3-4b88d1811e89")
+	)
+	(wire
+		(pts
+			(xy 193.04 24.13) (xy 193.04 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96510789-8154-4d9b-bb41-59c76319290f")
 	)
 	(wire
 		(pts
@@ -6295,6 +6748,16 @@
 			(type default)
 		)
 		(uuid "9a59f6ad-dfc5-469e-b27b-031cf5e85b2a")
+	)
+	(wire
+		(pts
+			(xy 203.2 86.36) (xy 203.2 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a857df8-62ed-47dd-ad6b-33ddb4e34dd1")
 	)
 	(wire
 		(pts
@@ -6398,7 +6861,7 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 38.1) (xy 200.66 36.83)
+			(xy 204.47 43.18) (xy 204.47 41.91)
 		)
 		(stroke
 			(width 0)
@@ -6425,6 +6888,16 @@
 			(type default)
 		)
 		(uuid "ae3a1453-1101-4509-b6c7-e263f53d1b62")
+	)
+	(wire
+		(pts
+			(xy 17.78 161.29) (xy 27.94 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae451105-ae28-4dd7-886c-dd61e051613b")
 	)
 	(wire
 		(pts
@@ -6528,6 +7001,26 @@
 	)
 	(wire
 		(pts
+			(xy 252.73 27.94) (xy 243.84 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b93bdf1c-58ca-41d5-aa88-49c26b3af5f7")
+	)
+	(wire
+		(pts
+			(xy 203.2 87.63) (xy 214.63 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b9d7b506-fa96-4c93-a193-f25bb89d436f")
+	)
+	(wire
+		(pts
 			(xy 55.88 142.24) (xy 55.88 143.51)
 		)
 		(stroke
@@ -6545,6 +7038,16 @@
 			(type default)
 		)
 		(uuid "bc53442b-0416-4af3-8307-92b08462562a")
+	)
+	(wire
+		(pts
+			(xy 243.84 27.94) (xy 243.84 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd3b3612-ea0d-42dc-ba1d-cdab3e271cdb")
 	)
 	(wire
 		(pts
@@ -6568,7 +7071,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 176.53) (xy 132.08 177.8)
+			(xy 124.46 175.26) (xy 124.46 177.8)
 		)
 		(stroke
 			(width 0)
@@ -6618,13 +7121,13 @@
 	)
 	(wire
 		(pts
-			(xy 229.87 111.76) (xy 240.03 111.76)
+			(xy 27.94 161.29) (xy 27.94 156.21)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c21d996f-879c-4e92-aee1-f4ae147d9712")
+		(uuid "c2b5ad5b-a407-447a-8fd2-01015a647d04")
 	)
 	(wire
 		(pts
@@ -6645,16 +7148,6 @@
 			(type default)
 		)
 		(uuid "c44df8f7-4dcb-49b5-9e46-5d0dbd0afbae")
-	)
-	(wire
-		(pts
-			(xy 193.04 24.13) (xy 193.04 25.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c5c93dcd-d1d2-4696-bcd3-6c6c27de3234")
 	)
 	(wire
 		(pts
@@ -6798,6 +7291,16 @@
 	)
 	(wire
 		(pts
+			(xy 261.62 27.94) (xy 252.73 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5b85a28-4ea3-44fc-8993-76dd4efba1f5")
+	)
+	(wire
+		(pts
 			(xy 156.21 140.97) (xy 156.21 143.51)
 		)
 		(stroke
@@ -6825,6 +7328,16 @@
 			(type default)
 		)
 		(uuid "ddb925d7-d349-45c9-874d-af4804e224a1")
+	)
+	(wire
+		(pts
+			(xy 17.78 160.02) (xy 17.78 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de7b96ce-cdff-4281-9714-d087fe66f81a")
 	)
 	(wire
 		(pts
@@ -6908,16 +7421,6 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 177.8) (xy 127 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e73dd782-35df-460b-8614-67a6c96b8183")
-	)
-	(wire
-		(pts
 			(xy 185.42 53.34) (xy 185.42 52.07)
 		)
 		(stroke
@@ -6988,7 +7491,7 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 181.61) (xy 142.24 177.8)
+			(xy 142.24 181.61) (xy 142.24 179.07)
 		)
 		(stroke
 			(width 0)
@@ -7574,13 +8077,14 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 118.11 196.85 0)
+			(at 120.65 193.0399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -7652,13 +8156,14 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 54.61 191.77 0)
+			(at 57.15 187.9599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -8025,7 +8530,7 @@
 		(fields_autoplaced yes)
 		(uuid "104a02ed-6d6b-43a0-8ece-dc9c56607db4")
 		(property "Reference" "BT1"
-			(at 33.02 88.3285 0)
+			(at 33.02 88.3284 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8036,7 +8541,7 @@
 			)
 		)
 		(property "Value" "Battery_Cell"
-			(at 33.02 90.8685 0)
+			(at 33.02 90.8684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8079,6 +8584,39 @@
 				)
 			)
 		)
+		(property "Sim.Device" "V"
+			(at 29.21 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" "DC"
+			(at 29.21 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=+ 2=-"
+			(at 29.21 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ec28aca9-9c97-4200-8efb-d989e4872a33")
 		)
@@ -8096,7 +8634,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 67.31 129.54 0)
+		(at 64.77 127 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8107,7 +8645,7 @@
 		(fields_autoplaced yes)
 		(uuid "10b299ea-7a48-4365-ad77-d897398a4850")
 		(property "Reference" "#PWR08"
-			(at 67.31 133.35 0)
+			(at 64.77 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8118,17 +8656,18 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 67.31 124.46 0)
+			(at 67.31 125.7299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 67.31 129.54 0)
+			(at 64.77 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8139,7 +8678,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 67.31 129.54 0)
+			(at 64.77 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8150,7 +8689,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 67.31 129.54 0)
+			(at 64.77 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8225,7 +8764,7 @@
 				)
 			)
 		)
-		(property "Description" "Rotary encoder, dual channel, incremental quadrate outputs, with switch"
+		(property "Description" "Rotary encoder, dual channel, incremental quadrate outputs, with switch and MP Pin"
 			(at 191.77 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -8264,6 +8803,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 219.71 110.49 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "169627a2-17de-4232-9e88-99c803662fc4")
+		(property "Reference" "TP14"
+			(at 222.25 105.9179 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "5015"
+			(at 222.25 108.4579 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
+			(at 224.79 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 224.79 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 219.71 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "157c52b8-58fb-4da4-ad23-c314e480bcdf")
+		)
+		(instances
+			(project "Daylight_Lamp"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "TP14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Boost:+30V")
 		(at 240.03 146.05 0)
 		(unit 1)
@@ -8287,13 +8905,14 @@
 			)
 		)
 		(property "Value" "+30V"
-			(at 240.03 144.78 0)
+			(at 242.57 148.5899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -8424,6 +9043,82 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 252.73 43.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "22c99c90-efea-4bba-99ec-57ab009b1c33")
+		(property "Reference" "H3"
+			(at 255.27 41.9099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 255.27 44.4499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_ISO7380"
+			(at 252.73 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 252.73 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 252.73 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Daylight_Lamp"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "H3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:Conn_01x04_Pin")
 		(at 217.17 36.83 0)
 		(mirror y)
@@ -8437,7 +9132,7 @@
 		(fields_autoplaced yes)
 		(uuid "254fcab0-a4ee-4bb2-8f50-08b160dfa19e")
 		(property "Reference" "J2"
-			(at 218.44 36.83 0)
+			(at 218.44 36.8299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8448,7 +9143,7 @@
 			)
 		)
 		(property "Value" "0705530003"
-			(at 218.44 39.37 0)
+			(at 218.44 39.3699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8569,13 +9264,14 @@
 			)
 		)
 		(property "Value" "+30V"
-			(at 46.99 165.1 0)
+			(at 49.53 168.9099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -8647,13 +9343,14 @@
 			)
 		)
 		(property "Value" "VBUS"
-			(at 186.69 45.72 0)
+			(at 189.23 49.5299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -8725,13 +9422,14 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 97.79 55.88 0)
+			(at 100.33 52.0699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -8792,7 +9490,7 @@
 		(fields_autoplaced yes)
 		(uuid "2f9dd123-6faa-4746-85d5-31da08aa54a6")
 		(property "Reference" "J4"
-			(at 248.92 151.13 0)
+			(at 248.92 151.1299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8803,7 +9501,7 @@
 			)
 		)
 		(property "Value" "0705530001"
-			(at 248.92 153.67 0)
+			(at 248.92 153.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8978,13 +9676,14 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 127 20.32 0)
+			(at 129.54 24.1299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -9112,6 +9811,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 149.86 177.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3be04a29-c388-4a1a-86c0-28dc22daefb5")
+		(property "Reference" "TP10"
+			(at 152.4 173.2279 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "5015"
+			(at 152.4 175.7679 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
+			(at 154.94 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 154.94 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 149.86 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7c6b5e83-5ae4-40bb-afb3-9e65f74dc3fb")
+		)
+		(instances
+			(project "Daylight_Lamp"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "TP10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 87.63 44.45 0)
 		(unit 1)
@@ -9217,13 +9995,14 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 85.09 196.85 0)
+			(at 87.63 193.0399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -9430,6 +10209,82 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 252.73 33.02 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4789371a-17d9-4f84-9d3a-77ea1024c939")
+		(property "Reference" "H1"
+			(at 255.27 31.7499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 255.27 34.2899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_ISO7380"
+			(at 252.73 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 252.73 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 252.73 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Daylight_Lamp"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 97.79 44.45 0)
 		(unit 1)
@@ -9602,7 +10457,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "49a7d3e3-5de1-4a85-aeb3-23efa7ad0c50")
 		(property "Reference" "U4"
 			(at 163.83 19.05 0)
@@ -9615,7 +10469,7 @@
 			)
 		)
 		(property "Value" "MPQ5069GQV-AEC1-Z"
-			(at 163.83 22.86 0)
+			(at 163.83 21.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9770,13 +10624,14 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 179.07 114.3 0)
+			(at 181.61 118.1099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -9819,6 +10674,82 @@
 			(project "Daylight_Lamp"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR018")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 19.05 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "550be85b-904c-421d-9554-fcdedc0b9155")
+		(property "Reference" "H6"
+			(at 21.59 113.0299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 21.59 115.5699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2_ISO7380"
+			(at 19.05 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 19.05 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 19.05 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Daylight_Lamp"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "H6")
 					(unit 1)
 				)
 			)
@@ -9987,6 +10918,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 270.51 26.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5dcbbad0-6728-4e3c-a93c-0d0422aa61a4")
+		(property "Reference" "TP4"
+			(at 273.05 22.0979 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "5001"
+			(at 273.05 24.6379 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
+			(at 275.59 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 275.59 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 270.51 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2f431ef2-58e3-47f0-9fef-35a232f5959f")
+		)
+		(instances
+			(project "Daylight_Lamp"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "TP4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 156.21 130.81 270)
 		(unit 1)
@@ -10141,6 +11151,164 @@
 			(project "Daylight_Lamp"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "C10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 261.62 26.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "698c4c44-316e-4d61-a048-7fe19e8a958e")
+		(property "Reference" "TP3"
+			(at 264.16 22.0979 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "5001"
+			(at 264.16 24.6379 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
+			(at 266.7 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 266.7 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 261.62 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8f8fde79-8c18-4723-883b-4276a9e5cc4e")
+		)
+		(instances
+			(project "Daylight_Lamp"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "TP3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 203.2 86.36 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6a1ed3dc-8360-4110-a1dd-bc05e7c69013")
+		(property "Reference" "TP5"
+			(at 205.74 81.7879 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "5015"
+			(at 205.74 84.3279 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
+			(at 208.28 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 208.28 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 203.2 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fd986025-99ac-4982-a84d-8e0817349781")
+		)
+		(instances
+			(project "Daylight_Lamp"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "TP5")
 					(unit 1)
 				)
 			)
@@ -10404,6 +11572,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 252.73 26.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "79045f65-c650-4cb3-ba74-915496292fe8")
+		(property "Reference" "TP2"
+			(at 255.27 22.0979 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "5001"
+			(at 255.27 24.6379 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
+			(at 257.81 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 257.81 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 252.73 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4d0b83e8-bbcd-48db-bd1d-0f51eb16201c")
+		)
+		(instances
+			(project "Daylight_Lamp"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "TP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 29.21 77.47 0)
 		(unit 1)
@@ -10427,13 +11674,14 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 29.21 72.39 0)
+			(at 31.75 76.1999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -10483,7 +11731,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 200.66 38.1 0)
+		(at 204.47 43.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10494,7 +11742,7 @@
 		(fields_autoplaced yes)
 		(uuid "7d49e12a-4d74-4896-a822-308074f594b9")
 		(property "Reference" "#PWR09"
-			(at 200.66 44.45 0)
+			(at 204.47 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10505,17 +11753,18 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 200.66 43.18 0)
+			(at 207.01 44.4499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 200.66 38.1 0)
+			(at 204.47 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10526,7 +11775,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 200.66 38.1 0)
+			(at 204.47 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10537,7 +11786,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 200.66 38.1 0)
+			(at 204.47 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10561,7 +11810,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 20.32 140.97 0)
+		(at 16.51 139.7 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10572,7 +11821,7 @@
 		(fields_autoplaced yes)
 		(uuid "80667432-57e2-4312-b004-401d8251e902")
 		(property "Reference" "#PWR01"
-			(at 20.32 144.78 0)
+			(at 16.51 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10583,17 +11832,18 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 20.32 135.89 0)
+			(at 19.05 138.4299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 20.32 140.97 0)
+			(at 16.51 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10604,7 +11854,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 20.32 140.97 0)
+			(at 16.51 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10615,7 +11865,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 20.32 140.97 0)
+			(at 16.51 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10661,13 +11911,14 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 96.52 163.83 0)
+			(at 99.06 160.0199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -10728,7 +11979,7 @@
 		(fields_autoplaced yes)
 		(uuid "838cc3a6-01f7-404e-abb2-d7c5fc9061ec")
 		(property "Reference" "J3"
-			(at 248.92 133.35 0)
+			(at 248.92 133.3499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10739,7 +11990,7 @@
 			)
 		)
 		(property "Value" "0705530001"
-			(at 248.92 135.89 0)
+			(at 248.92 135.8899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10832,13 +12083,14 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 52.07 135.89 0)
+			(at 54.61 139.6999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -10911,13 +12163,14 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 35.56 147.32 0)
+			(at 38.1 143.5099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
@@ -10997,7 +12250,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical"
 			(at 30.48 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -11075,13 +12328,14 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 81.28 118.11 0)
+			(at 83.82 121.9199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -11124,6 +12378,164 @@
 			(project "Daylight_Lamp"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 17.78 151.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a410ff7f-6171-45a2-be7a-abaf31803a39")
+		(property "Reference" "TP11"
+			(at 20.32 146.5579 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "5015"
+			(at 20.32 149.0979 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
+			(at 22.86 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 22.86 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 17.78 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "82e1f681-1a7c-4211-a39f-362b801993f3")
+		)
+		(instances
+			(project "Daylight_Lamp"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "TP11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 219.71 76.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a4e05799-c657-499b-8422-89270d24783d")
+		(property "Reference" "TP13"
+			(at 222.25 71.6279 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "5015"
+			(at 222.25 74.1679 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
+			(at 224.79 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 224.79 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 219.71 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c4c9fa13-de26-4500-9e94-f3030c8df230")
+		)
+		(instances
+			(project "Daylight_Lamp"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "TP13")
 					(unit 1)
 				)
 			)
@@ -11400,6 +12812,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 17.78 160.02 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a904b0c5-abdb-4541-88b5-797575108c25")
+		(property "Reference" "TP12"
+			(at 20.32 155.4479 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "5015"
+			(at 20.32 157.9879 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
+			(at 22.86 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 22.86 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 17.78 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6a31350a-4082-4144-8c6a-0ca2ef8aac40")
+		)
+		(instances
+			(project "Daylight_Lamp"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "TP12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 146.05 153.67 0)
 		(unit 1)
@@ -11481,6 +12972,82 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 19.05 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "aaf0159b-1e08-4325-a674-95b9f3551435")
+		(property "Reference" "H7"
+			(at 21.59 118.1099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 21.59 120.6499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2_ISO7380"
+			(at 19.05 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 19.05 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 19.05 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Daylight_Lamp"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "H7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 137.16 77.47 0)
 		(unit 1)
@@ -11504,13 +13071,14 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 137.16 82.55 0)
+			(at 139.7 78.7399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -11721,6 +13289,82 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 19.05 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c3b90b5f-1dde-41ae-b03d-574e6cce4c49")
+		(property "Reference" "H5"
+			(at 21.59 107.9499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 21.59 110.4899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2_ISO7380"
+			(at 19.05 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 19.05 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 19.05 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Daylight_Lamp"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "H5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 186.69 74.93 0)
 		(unit 1)
@@ -11744,13 +13388,14 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 186.69 80.01 0)
+			(at 189.23 76.1999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -11799,6 +13444,237 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 243.84 26.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c8e72d9c-b555-4116-b30b-e2ce151f5209")
+		(property "Reference" "TP1"
+			(at 246.38 22.0979 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "5001"
+			(at 246.38 24.6379 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
+			(at 248.92 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 248.92 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 243.84 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "74e5d047-8328-4e9d-98f6-b5636080d2a1")
+		)
+		(instances
+			(project "Daylight_Lamp"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "TP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 19.05 104.14 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c9aab650-0b64-446a-82a8-2ba76cc8139a")
+		(property "Reference" "H4"
+			(at 21.59 102.8699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 21.59 105.4099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2_ISO7380"
+			(at 19.05 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 19.05 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 19.05 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Daylight_Lamp"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 252.73 38.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cee75f30-9ab4-4781-a5e6-6a0a3d162f99")
+		(property "Reference" "H2"
+			(at 255.27 36.8299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 255.27 39.3699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_ISO7380"
+			(at 252.73 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 252.73 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 252.73 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Daylight_Lamp"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5V")
 		(at 142.24 175.26 0)
 		(unit 1)
@@ -11822,13 +13698,14 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 142.24 170.18 0)
+			(at 144.78 173.9899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -11952,6 +13829,84 @@
 			(project "Daylight_Lamp"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "C9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 243.84 29.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d48b9f11-1ad9-421a-a8d4-e7301dd31cd6")
+		(property "Reference" "#PWR041"
+			(at 243.84 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 243.84 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 243.84 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 243.84 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 243.84 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "eafeba74-1319-4d5b-b1c5-e1885ef3807e")
+		)
+		(instances
+			(project "Daylight_Lamp"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)
@@ -12204,7 +14159,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 132.08 176.53 0)
+		(at 124.46 175.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12215,7 +14170,7 @@
 		(fields_autoplaced yes)
 		(uuid "e2a206e4-4992-4202-923e-629f3550ecf6")
 		(property "Reference" "#FLG03"
-			(at 132.08 174.625 0)
+			(at 124.46 173.355 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12226,17 +14181,18 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 132.08 171.45 0)
+			(at 127 173.9899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 132.08 176.53 0)
+			(at 124.46 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12247,7 +14203,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 132.08 176.53 0)
+			(at 124.46 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12258,7 +14214,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 132.08 176.53 0)
+			(at 124.46 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12304,13 +14260,14 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 193.04 19.05 0)
+			(at 195.58 22.8599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -12353,6 +14310,85 @@
 			(project "Daylight_Lamp"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#FLG02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 194.31 97.79 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e60172b8-2b26-4940-a222-f8482771d8cb")
+		(property "Reference" "TP6"
+			(at 196.85 93.2179 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "5015"
+			(at 196.85 95.7579 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
+			(at 199.39 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 199.39 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 194.31 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "932e91dd-b26d-4066-bfd9-98d87e7d0a5d")
+		)
+		(instances
+			(project "Daylight_Lamp"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "TP6")
 					(unit 1)
 				)
 			)
@@ -12462,13 +14498,14 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 55.88 71.12 0)
+			(at 58.42 74.9299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -12540,13 +14577,14 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 201.93 165.1 0)
+			(at 204.47 161.2899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -12618,13 +14656,14 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 55.88 107.95 0)
+			(at 58.42 104.1399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -12778,13 +14817,14 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 107.95 58.42 0)
+			(at 110.49 54.6099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
