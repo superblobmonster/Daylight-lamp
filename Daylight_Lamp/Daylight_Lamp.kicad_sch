@@ -4847,6 +4847,26 @@
 		)
 		(uuid "6220287c-def7-4920-ac68-06391b6a108d")
 	)
+	(text "100kHz nominal PWM"
+		(exclude_from_sim no)
+		(at 140.462 97.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "77785155-b9d6-4081-9c47-8d34dcd711b6")
+	)
+	(text "100kHz nominal PWM"
+		(exclude_from_sim no)
+		(at 140.462 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "fe345292-547e-47c0-8de6-04807dcac0ee")
+	)
 	(junction
 		(at 124.46 177.8)
 		(diameter 0)
@@ -7956,6 +7976,28 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 186.69 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "CRCW060310K0FKEA"
+			(at 186.69 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "24b5b5d8-bfba-4591-bb46-3d7cf0452c7d")
 		)
@@ -8028,6 +8070,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 123.19 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
 			(at 123.19 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -8277,6 +8330,28 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 85.09 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "LMR16006YQ5DDCRQ1"
+			(at 85.09 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4bdf468c-122a-4d54-aaf5-2f00529c0386")
 		)
@@ -8371,6 +8446,17 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 132.08 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "260fd669-dc57-4c26-a52e-80537d189ccc")
 		)
@@ -8441,6 +8527,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 96.52 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
 			(at 96.52 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -8617,6 +8714,28 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 29.21 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "3001"
+			(at 29.21 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ec28aca9-9c97-4200-8efb-d989e4872a33")
 		)
@@ -8775,6 +8894,28 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 191.77 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "EN11-HSB1AQ20"
+			(at 191.77 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "A"
 			(uuid "0ffdafbc-cb3e-40ae-85fd-a15cdbd77377")
 		)
@@ -8859,6 +9000,28 @@
 			)
 		)
 		(property "Description" "test point"
+			(at 219.71 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
+			(at 219.71 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "5015"
 			(at 219.71 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -9027,6 +9190,28 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 139.7 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "CRCW060310K0FKEA"
+			(at 139.7 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9edb2743-faa4-4423-b2ef-36502bd30cab")
 		)
@@ -9099,6 +9284,17 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
+			(at 252.73 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
 			(at 252.73 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -9209,6 +9405,28 @@
 			)
 		)
 		(property "Crimp Contact" "https://www.molex.com/en-us/products/part-detail/16020082"
+			(at 217.17 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
+			(at 217.17 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "0705530003"
 			(at 217.17 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -9555,6 +9773,28 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 247.65 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "0705530001"
+			(at 247.65 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6ed8681f-04e4-46de-940a-6d170c8ac397")
 		)
@@ -9627,6 +9867,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 127 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
+			(at 127 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "C0805C104M5RACTU"
 			(at 127 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -9795,6 +10057,28 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 171.45 146.05 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "CRCW060310K0FKEA"
+			(at 171.45 146.05 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "47355420-823c-4482-aa56-561f23970e79")
 		)
@@ -9877,6 +10161,28 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 149.86 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "5015"
+			(at 149.86 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7c6b5e83-5ae4-40bb-afb3-9e65f74dc3fb")
 		)
@@ -9946,6 +10252,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 87.63 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
+			(at 87.63 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "C0805C104M5RACTU"
 			(at 87.63 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -10114,6 +10442,28 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 166.37 140.97 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "CRCW060310K0FKEA"
+			(at 166.37 140.97 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2b824f50-9833-4aa1-9714-1103bc1f91aa")
 		)
@@ -10184,6 +10534,28 @@
 		)
 		(property "Description" "Inductor"
 			(at 114.3 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
+			(at 114.3 177.8 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "CC453232-6R8KL"
+			(at 114.3 177.8 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10275,6 +10647,17 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 252.73 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "Daylight_Lamp"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
@@ -10341,6 +10724,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 97.79 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
+			(at 97.79 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "CRCW060320K0FKEA"
 			(at 97.79 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -10432,6 +10837,28 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 179.07 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "CRCW060310K0FKEA"
+			(at 179.07 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1ab8895e-e4db-4cd5-b98e-3fa021fc6f25")
 		)
@@ -10503,6 +10930,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 163.83 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
+			(at 163.83 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "MPQ5069GQV-AEC1-Z"
 			(at 163.83 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -10746,6 +11195,17 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 19.05 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "Daylight_Lamp"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
@@ -10811,6 +11271,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 171.45 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
+			(at 171.45 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "CRCW060310K0FKEA"
 			(at 171.45 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -10902,6 +11384,28 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 105.41 185.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "MBRAF3200T3G"
+			(at 105.41 185.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ece57a56-3428-40cf-a7e3-74dce12e2941")
 		)
@@ -10974,6 +11478,28 @@
 			)
 		)
 		(property "Description" "test point"
+			(at 270.51 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
+			(at 270.51 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "5001"
 			(at 270.51 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -11060,6 +11586,28 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 156.21 130.81 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "CRCW060310K0FKEA"
+			(at 156.21 130.81 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "274f5175-0592-4df3-84f6-fdf205943bb3")
 		)
@@ -11131,6 +11679,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 166.37 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
+			(at 166.37 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "C0805C103K5RACTU"
 			(at 166.37 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -11223,6 +11793,28 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 261.62 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "5001"
+			(at 261.62 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8f8fde79-8c18-4723-883b-4276a9e5cc4e")
 		)
@@ -11292,6 +11884,28 @@
 			)
 		)
 		(property "Description" "test point"
+			(at 203.2 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
+			(at 203.2 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "5015"
 			(at 203.2 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -11381,6 +11995,28 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 55.88 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "CRCW060310K0FKEA"
+			(at 55.88 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "859bc0f6-7aae-4376-9625-16b342d5fb71")
 		)
@@ -11453,6 +12089,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 186.69 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
+			(at 186.69 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "CRCW0603100KFKEA"
 			(at 186.69 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -11556,6 +12214,17 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 142.24 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ed556779-1e61-4777-9b35-e1cc102c3352")
 		)
@@ -11628,6 +12297,28 @@
 			)
 		)
 		(property "Description" "test point"
+			(at 252.73 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
+			(at 252.73 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "5001"
 			(at 252.73 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -12044,6 +12735,28 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 247.65 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "0705530001"
+			(at 247.65 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4d5d62a2-0f95-488f-9192-b2c150a950d7")
 		)
@@ -12283,6 +12996,28 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 30.48 135.89 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "RS1-04-G"
+			(at 30.48 135.89 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "50eb6273-05b2-4580-9df5-0adc1f5c0a1a")
 		)
@@ -12450,6 +13185,28 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 17.78 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "5015"
+			(at 17.78 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "82e1f681-1a7c-4211-a39f-362b801993f3")
 		)
@@ -12529,6 +13286,28 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 219.71 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "5015"
+			(at 219.71 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c4c9fa13-de26-4500-9e94-f3030c8df230")
 		)
@@ -12595,6 +13374,28 @@
 			)
 		)
 		(property "Description" "±5ppm, I2C Real-Time Clock SOIC-8"
+			(at 55.88 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
+			(at 55.88 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "DS3231MZ+TRL"
 			(at 55.88 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -12714,6 +13515,17 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 193.04 34.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1b627d12-e366-40dd-8f9b-7060159a5f10")
 		)
@@ -12786,6 +13598,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 107.95 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
+			(at 107.95 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "C0805C104M5RACTU"
 			(at 107.95 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -12878,6 +13712,28 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 17.78 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "5015"
+			(at 17.78 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6a31350a-4082-4144-8c6a-0ca2ef8aac40")
 		)
@@ -12946,6 +13802,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 146.05 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
+			(at 146.05 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "C0805C103K5RACTU"
 			(at 146.05 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -13028,6 +13906,17 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
+			(at 19.05 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
 			(at 19.05 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -13191,6 +14080,28 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 74.93 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "BAV19W-E3-18"
+			(at 74.93 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2c70d510-d60c-4bed-aef6-47a1a52339b8")
 		)
@@ -13273,6 +14184,28 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 46.99 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "GCM32EC71H106KA03L"
+			(at 46.99 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c5e75eaa-952d-4330-bf86-8b780c910afa")
 		)
@@ -13345,6 +14278,17 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
+			(at 19.05 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
 			(at 19.05 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -13510,6 +14454,28 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 243.84 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "5001"
+			(at 243.84 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "74e5d047-8328-4e9d-98f6-b5636080d2a1")
 		)
@@ -13589,6 +14555,17 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 19.05 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "Daylight_Lamp"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
@@ -13655,6 +14632,17 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
+			(at 252.73 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
 			(at 252.73 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -13809,6 +14797,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 156.21 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
+			(at 156.21 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "C0805C103K5RACTU"
 			(at 156.21 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -13979,6 +14989,28 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 48.26 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "CRCW060310K0FKEA"
+			(at 48.26 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1b3b5133-f0d4-4368-9952-04a2facb6138")
 		)
@@ -14050,6 +15082,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 163.83 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
+			(at 163.83 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "CRCW060310K0FKEA"
 			(at 163.83 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -14132,6 +15186,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 137.16 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
+			(at 137.16 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "CRCW060310K0FKEA"
 			(at 137.16 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -14382,6 +15458,28 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 194.31 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "5015"
+			(at 194.31 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "932e91dd-b26d-4066-bfd9-98d87e7d0a5d")
 		)
@@ -14450,6 +15548,28 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 102.87 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
+			(at 102.87 172.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "C0805C104M5RACTU"
+			(at 102.87 172.72 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14778,6 +15898,28 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 127 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "C0805C105K4RACTU"
+			(at 127 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7d778a29-f1e2-41ef-bf6f-678a0ae6af48")
 		)
@@ -14929,6 +16071,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 60.96 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
+			(at 60.96 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "C0805C104M5RACTU"
 			(at 60.96 179.07 0)
 			(hide yes)
 			(show_name no)

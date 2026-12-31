@@ -5334,6 +5334,28 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 222.25 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "GCM32EC71H106KA03L"
+			(at 222.25 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0286034f-5047-4c4d-931c-173771fbf331")
 		)
@@ -5409,6 +5431,28 @@
 			)
 		)
 		(property "Description" "12.8A Id, 60V Vds, N-Channel TrenchMOS MOSFET, 73mOhm Ron, 4.4nC Qqd, -55 to 175 °C, LFPAK33"
+			(at 170.18 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
+			(at 170.18 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "BUK9M85-60EX"
 			(at 170.18 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -5589,6 +5633,28 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 209.55 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "GCM32EC71H106KA03L"
+			(at 209.55 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "01adcfe2-160a-4c2f-bac5-322bf2a1d630")
 		)
@@ -5661,6 +5727,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 232.41 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
+			(at 232.41 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "GCM32EC71H106KA03L"
 			(at 232.41 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -5753,6 +5841,28 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 219.71 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "GCM32EC71H106KA03L"
+			(at 219.71 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "cfb73aa0-3336-43d2-82d3-94491dfe0bff")
 		)
@@ -5791,7 +5901,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "290k"
+		(property "Value" "240k"
 			(at 83.82 130.8099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5825,6 +5935,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 81.28 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
+			(at 81.28 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "CRCW0603240KFKEA"
 			(at 81.28 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -5906,6 +6038,28 @@
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 77.47 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
+			(at 77.47 96.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "C0603C473K4RECAUTO"
+			(at 77.47 96.52 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6309,6 +6463,28 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 151.13 121.92 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "C0805C104M5RACTU"
+			(at 151.13 121.92 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "24999e64-b7eb-4a74-8eb2-5c356f77e715")
 		)
@@ -6462,6 +6638,28 @@
 			)
 		)
 		(property "Description" "12.8A Id, 60V Vds, N-Channel TrenchMOS MOSFET, 73mOhm Ron, 4.4nC Qqd, -55 to 175 °C, LFPAK33"
+			(at 170.18 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
+			(at 170.18 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "BUK9M85-60EX"
 			(at 170.18 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -6632,6 +6830,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 92.71 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
+			(at 92.71 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "LTC3784EGN-PBF"
 			(at 92.71 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -6881,6 +7101,28 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 210.82 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "C0805C104M5RACTU"
+			(at 210.82 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ea5d9809-864f-4a0a-9b56-2fddaa83ce85")
 		)
@@ -6961,6 +7203,28 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 78.74 113.03 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "C0805C221J5GACTU"
+			(at 78.74 113.03 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fdf9ad69-f2da-404d-a00d-47831657aa2c")
 		)
@@ -7032,6 +7296,28 @@
 		)
 		(property "Description" "Resistor"
 			(at 85.09 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
+			(at 85.09 104.14 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "CRCW060310K0FKEA"
+			(at 85.09 104.14 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7123,6 +7409,17 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 52.07 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "8ed2f844-9baf-4f58-bf0a-db4c08b1be91")
 		)
@@ -7194,6 +7491,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 151.13 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
+			(at 151.13 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "C0805C475K4RACTU"
 			(at 151.13 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -7374,6 +7693,17 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 199.39 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b54c79a2-e3fc-4b8f-a797-4d39af5f109c")
 		)
@@ -7539,6 +7869,28 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 86.36 90.17 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "CRCW0603100KFKEA"
+			(at 86.36 90.17 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "54e25a76-b6c7-48ba-8c0e-40821617237b")
 		)
@@ -7614,6 +7966,28 @@
 			)
 		)
 		(property "Description" "12.8A Id, 60V Vds, N-Channel TrenchMOS MOSFET, 73mOhm Ron, 4.4nC Qqd, -55 to 175 °C, LFPAK33"
+			(at 170.18 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
+			(at 170.18 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "BUK9M85-60EX"
 			(at 170.18 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -7715,6 +8089,28 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 269.24 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "5015"
+			(at 269.24 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c43cdc42-7a73-4151-a4e1-bffd545802c2")
 		)
@@ -7749,7 +8145,7 @@
 				)
 			)
 		)
-		(property "Value" "12.1k"
+		(property "Value" "10k"
 			(at 74.93 119.38 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7783,6 +8179,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 74.93 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
+			(at 74.93 123.19 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7864,6 +8271,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 217.17 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
+			(at 217.17 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "GCM32EC71H106KA03L"
 			(at 217.17 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -8033,6 +8462,28 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 237.49 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "GCM32EC71H106KA03L"
+			(at 237.49 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ad253683-4fec-4858-8d90-9be5ffe1a505")
 		)
@@ -8191,6 +8642,28 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 139.7 106.68 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "BAV19W-E3-18"
+			(at 139.7 106.68 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "dbf28948-5d1d-4343-8b43-4791e3d36a06")
 		)
@@ -8282,6 +8755,17 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 199.39 123.19 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9c0956f0-9f2a-4fa0-a9be-5d55e83c41de")
 		)
@@ -8360,6 +8844,28 @@
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 148.59 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
+			(at 148.59 69.85 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "C0805C104M5RACTU"
+			(at 148.59 69.85 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8541,6 +9047,17 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 262.89 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "43f083fd-e0ef-43a7-bf7d-918b64c8baa2")
 		)
@@ -8613,6 +9130,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 242.57 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
+			(at 242.57 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "GCM32EC71H106KA03L"
 			(at 242.57 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -8714,6 +9253,17 @@
 				)
 			)
 		)
+		(property "Alt part" "SRP7028A-4R7M"
+			(at 187.96 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "bbadcc00-eb00-4073-b579-0725c2d6c3c4")
 		)
@@ -8786,6 +9336,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 219.71 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
+			(at 219.71 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "GCM32EC71H106KA03L"
 			(at 219.71 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -8870,6 +9442,28 @@
 			)
 		)
 		(property "Description" "12.8A Id, 60V Vds, N-Channel TrenchMOS MOSFET, 73mOhm Ron, 4.4nC Qqd, -55 to 175 °C, LFPAK33"
+			(at 170.18 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
+			(at 170.18 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "BUK9M85-60EX"
 			(at 170.18 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -8980,6 +9574,17 @@
 				)
 			)
 		)
+		(property "Alt part" "SRP7028A-4R7M"
+			(at 187.96 123.19 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8694af07-2e2b-42a0-9363-1c8b6c42e5a4")
 		)
@@ -9052,6 +9657,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 227.33 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
+			(at 227.33 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "GCM32EC71H106KA03L"
 			(at 227.33 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -9223,6 +9850,28 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 162.56 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "C0805C104M5RACTU"
+			(at 162.56 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1565ac2c-c1c6-4ab9-958c-6ba6a77bf081")
 		)
@@ -9295,6 +9944,28 @@
 		)
 		(property "Description" "Schottky diode"
 			(at 139.7 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
+			(at 139.7 80.01 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "BAV19W-E3-18"
+			(at 139.7 80.01 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9555,6 +10226,17 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 250.19 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b631b2b9-a6a0-453c-9f84-ac37cfda4075")
 		)
@@ -9626,6 +10308,28 @@
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 72.39 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
+			(at 72.39 104.14 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "C0805C103K5RACTU"
+			(at 72.39 104.14 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9717,6 +10421,28 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 205.74 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "C0805C104M5RACTU"
+			(at 205.74 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9eda5b31-2465-49fa-97ee-b387b6e1bf62")
 		)
@@ -9787,6 +10513,28 @@
 		)
 		(property "Description" "Resistor"
 			(at 144.78 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
+			(at 144.78 57.15 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "CRCW060310K0FKEA"
+			(at 144.78 57.15 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9878,6 +10626,28 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 209.55 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "GCM32EC71H106KA03L"
+			(at 209.55 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "21db891a-8adb-4538-b320-0a270c7f0d0a")
 		)
@@ -9950,6 +10720,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 52.07 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
 			(at 52.07 77.47 0)
 			(hide yes)
 			(show_name no)

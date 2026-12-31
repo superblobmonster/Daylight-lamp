@@ -2667,7 +2667,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "2V/A gain\n\n1.65A dynamic range @ 3.3V\n\n1A drive current for BXEB-TL-2750G-3000-A-13\n2A absolute maximum rating"
+	(text "2V/A overall gain\n\n1.65A dynamic range @ 3.3V\n\n1A drive current for BXEB-TL-2750G-3000-A-13\n2A absolute maximum rating"
 		(exclude_from_sim no)
 		(at 231.902 68.834 0)
 		(effects
@@ -2677,6 +2677,17 @@
 			(justify left bottom)
 		)
 		(uuid "6a9e3c3a-3a26-4051-8b25-adb381475c76")
+	)
+	(text "100kHz nominal PWM\n~5A pk on inductor at 1.8A load"
+		(exclude_from_sim no)
+		(at 122.936 128.27 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "af7753eb-732e-40ae-bfd8-fa80b1ff3a02")
 	)
 	(text "Polarized cap optional?"
 		(exclude_from_sim no)
@@ -4044,6 +4055,28 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 194.31 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "GCM32EC71H106KA03L"
+			(at 194.31 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3bcce288-3654-412d-b95a-c153d5090150")
 		)
@@ -4130,6 +4163,28 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 153.67 96.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "MBRAF3200T3G"
+			(at 153.67 96.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d8e7a5cc-f4c8-453a-8634-503ec33713a4")
 		)
@@ -4206,6 +4261,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 140.97 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
+			(at 140.97 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "C0805C104M5RACTU"
 			(at 140.97 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -4302,6 +4379,28 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 181.61 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "C0805C104M5RACTU"
+			(at 181.61 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "eaa4afb8-7f77-4919-bfdb-b559e40df886")
 		)
@@ -4331,7 +4430,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "5a1bb3cb-bc16-4191-ad9b-38014d338419")
 		(property "Reference" "#FLG05"
 			(at 165.1 128.905 0)
@@ -4345,7 +4443,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 167.64 128.2699 0)
+			(at 160.274 131.064 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4460,6 +4558,28 @@
 		)
 		(property "Description" "Resistor"
 			(at 80.01 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
+			(at 80.01 114.3 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "CRCW060333K0FKEA"
+			(at 80.01 114.3 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4722,6 +4842,28 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 208.28 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "C0805C104M5RACTU"
+			(at 208.28 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b0ccf023-bfa8-4ffa-9af5-d8396dd90c2e")
 		)
@@ -4808,6 +4950,28 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 223.52 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "CRCW060382K5FKEA"
+			(at 223.52 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "42d2ebd9-5c02-435c-bde4-a01f423e794c")
 		)
@@ -4883,6 +5047,28 @@
 		)
 		(property "Description" "Resistor"
 			(at 124.46 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
+			(at 124.46 114.3 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "CRCW06032R00FKEA"
+			(at 124.46 114.3 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5061,6 +5247,28 @@
 				)
 			)
 		)
+		(property "Alt part" "1EDN7511BXUSA1"
+			(at 105.41 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "1EDN7550BXTSA1"
+			(at 105.41 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7f781810-4958-4edd-a168-713491268628")
 		)
@@ -5159,6 +5367,17 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 171.45 133.35 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "be6aa62d-95ea-4cab-ac2d-dcfd3253a86e")
 		)
@@ -5233,6 +5452,28 @@
 			)
 		)
 		(property "Description" "Current Shunt Monitor −16V to +80V Common-Mode Range, 20V/V, SOT-23-5"
+			(at 223.52 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
+			(at 223.52 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "INA193AIDBVR"
 			(at 223.52 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -5328,6 +5569,28 @@
 			)
 		)
 		(property "Description" "test point"
+			(at 177.8 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
+			(at 177.8 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "5015"
 			(at 177.8 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -5504,6 +5767,28 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 128.27 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "GCM32EC71H106KA03L"
+			(at 128.27 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f50f144c-6e67-4994-8f2c-cac8713702f1")
 		)
@@ -5601,6 +5886,17 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 171.45 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1edb9313-f655-4408-8bfe-99d2d53eb794")
 		)
@@ -5683,6 +5979,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 91.44 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
+			(at 91.44 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "C0805C104M5RACTU"
 			(at 91.44 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -5873,6 +6191,17 @@
 				)
 			)
 		)
+		(property "Alt part" "SRP7028A-4R7M"
+			(at 171.45 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f078e617-4404-4553-93f6-a9b4a5c7da37")
 		)
@@ -5970,6 +6299,17 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 207.01 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "be5b83e2-6a9c-417a-b673-edea53bedc89")
 		)
@@ -6046,6 +6386,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 83.82 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
+			(at 83.82 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "CRCW060333K0FKEA"
 			(at 83.82 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -6142,6 +6504,28 @@
 				)
 			)
 		)
+		(property "Alt part" ""
+			(at 223.52 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "CRCW060310K0FKEA"
+			(at 223.52 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c01ab119-dcd3-4c3f-9577-57df8afce2bd")
 		)
@@ -6220,6 +6604,28 @@
 			)
 		)
 		(property "Description" "12.8A Id, 60V Vds, N-Channel TrenchMOS MOSFET, 73mOhm Ron, 4.4nC Qqd, -55 to 175 °C, LFPAK33"
+			(at 168.91 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt part" ""
+			(at 168.91 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "BUK9M85-60EX"
 			(at 168.91 119.38 0)
 			(hide yes)
 			(show_name no)
